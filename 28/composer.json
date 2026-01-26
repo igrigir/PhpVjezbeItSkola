@@ -1,0 +1,15 @@
+{
+    "name": "igorj/28",
+    "autoload": {
+        "psr-4": {
+            "PHP28\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "igrigir",
+            "email": "igorj4427@gmail.com"
+        }
+    ],
+    "require": {}
+}

@@ -1,0 +1,9 @@
+1 src/modesl , src/controlers
+
+2. db.php  imamo u models
+3. User.php
+
+
+4.UserController.php  -controller
+
+5.Ucitati userController u index.php
