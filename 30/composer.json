@@ -1,0 +1,18 @@
+{
+    "name": "igorj/30",
+    "autoload": {
+        "psr-4": {
+            "PHP30\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "igrigir",
+            "email": "igorj4427@gmail.com"
+        }
+    ],
+    "require": {
+        "phpmailer/phpmailer": "^7.0",
+        "vlucas/phpdotenv": "^5.6"
+    }
+}
